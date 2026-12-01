@@ -33,6 +33,8 @@ A community-style reference for playing **Whiteout Survival** efficiently—from
 - **Low/moderate spender:** spend selectively on long-term progression bottlenecks and value bundles; avoid scattered purchases.
 - **Heavy spender:** focus on account-wide competitive breakpoints, efficient event timing, and coordinated battle execution—not just raw power.
 
+- [Research sources and fact-check standards](RESEARCH.md)
+
 ## Research & maintenance
 
 Community references used to cross-check event names and event rotations:
