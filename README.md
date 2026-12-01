@@ -16,6 +16,12 @@ A community-style reference for playing **Whiteout Survival** efficiently—from
 - [Canyon Clash](events/canyon-clash.md)
 - [State vs State (SvS / State of Power)](events/svs.md)
 - [King of Icefield (KOI)](events/koi.md)
+- [Frostfire Mine](events/frostfire-mine.md)
+- [Alliance Mobilization](events/alliance-mobilization.md)
+- [Alliance Championship](events/alliance-championship.md)
+- [Hall of Chiefs](events/hall-of-chiefs.md)
+- [Lucky Wheel](events/lucky-wheel.md)
+- [Polar Terrors](events/polar-terror.md)
 
 ## Player types
 
