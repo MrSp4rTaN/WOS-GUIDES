@@ -240,6 +240,12 @@ Temporary shops exchange event currency for resources, progression materials, co
 - [Canyon Clash](canyon-clash.md)
 - [State vs State / State of Power](svs.md)
 - [King of Icefield](koi.md)
+- [Frostfire Mine](frostfire-mine.md)
+- [Alliance Mobilization](alliance-mobilization.md)
+- [Alliance Championship](alliance-championship.md)
+- [Hall of Chiefs](hall-of-chiefs.md)
+- [Lucky Wheel](lucky-wheel.md)
+- [Polar Terrors](polar-terror.md)
 
 This catalogue now includes explanations for the listed event families, but it is not a claim that every event has a fully verified, step-by-step strategy. New or renamed events should be checked against their in-game rules and added with a dedicated guide when their mechanics are confirmed.
 
