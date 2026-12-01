@@ -22,6 +22,10 @@ A community-style reference for playing **Whiteout Survival** efficiently—from
 - [Hall of Chiefs](events/hall-of-chiefs.md)
 - [Lucky Wheel](events/lucky-wheel.md)
 - [Polar Terrors](events/polar-terror.md)
+- [Flame and Fangs](events/flame-and-fangs.md)
+- [Snowbusters](events/snowbusters.md)
+- [Wild Brawl](events/wild-brawl.md)
+- [The Labyrinth](events/labyrinth.md)
 
 ## Player types
 
